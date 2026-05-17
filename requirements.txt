@@ -1,0 +1,8 @@
+streamlit
+pandas
+openpyxl
+google-generativeai
+matplotlib
+python-dotenv
+requests
+python-telegram-bot
